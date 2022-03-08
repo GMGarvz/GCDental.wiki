@@ -1,0 +1,364 @@
+Welcome to the GCDental wiki!
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Writing Room group for mindul writers in North County Dublin, Ireland">
+    <meta name="keywords"
+        content="writing room, creative writing, writing group, mindfulness, meetup, Malahide, Dublin">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Writing Room</title>
+</head>
+
+<body>
+    <header>
+        
+        <!--NAVIGATION-->
+        <!--navigation bar with logo, 2 links to sections located on the home page and another link to 2nd page-->
+        
+        <!--flex container for responsive logo and navigation links-->
+        <nav class="flex-container">
+            <a href="index.html" aria-label="Click logo to go to the top of the home page">
+                <h1 class="logo">Writing Room</h1>
+            </a>
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html" class="active" aria-label="Go to top of the home page">Home</a></li>
+                <li class="nav-item"><a href="morningpages.html" aria-label="Go to second page with further reading on morning pages">Morning Pages</a></li>
+                <li class="nav-item"><a href="#events-schedule" aria-label="Go to event schedule section">Events</a></li>
+                <li class="nav-item"><a href="#form-section" aria-label="Go to the contact form section">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--HERO IMAGE SECTION-->
+
+    <!--container for hero image-->
+    <section id="hero-outer">
+
+        <!--hero image-->
+        <div id="hero-image">
+            <div id="hero-text">
+                <h2 class="intro">slow down. write.</h2>
+            </div>
+
+            <!--overlay text on hero image-->
+            <div id="cover-text">
+                <p>Mindful writing group</p>
+                <p>in Malahide</p>
+                <p>and North County Dublin</p>
+            </div>
+
+            <!--call to action button with link to the next section-->
+            <a class="button" href="#welcome" aria-label="Jump to the welcome section with the group purpose">Join us!</a>
+        </div>
+    </section>
+
+    <!--QUOTE SECTION-->
+
+    <!--quote set on a new line to create separate block of text-->
+
+    <figure class="quote" id="welcome">
+        <blockquote>
+            Handwriting is more connected to the movement of the heart.
+        </blockquote>
+        <figcaption>
+            &mdash; Natalie Goldberg, <cite>Writing Down the Bones: Freeing the Writer Within</cite>
+        </figcaption>
+    </figure>
+
+    
+    <!--WRITING ROOM MISSION SECTION-->
+    
+    <section id="writing-room">
+
+        <!--section header-->
+        <h2 class="intro">Why write with us?</h2>
+
+        <!--4 divs with reasons to join writing room-->
+        <div class="flex-reasons">
+            <div id="reason-one">
+                <div>
+                    <h3 class="category"><i class="fas fa-pen-nib"></i> Just write</h3>
+                    <p>Find time and space to write</p>
+                </div>
+            </div>
+            <div id="reason-two">
+                <div>
+                    <h3 class="category"><i class="fas fa-spa"></i> Slow down</h3>
+                    <p>Go offline and write by hand</p>
+                </div>
+            </div>
+            <div id="reason-three">
+                <h3 class="category"><i class="fas fa-anchor"></i> Get into the flow</h3>
+                <p>Keep showing up, keep writing</p>
+            </div>
+            <div id="reason-four">
+                <h3 class="category"><i class="fas fa-book-reader"></i> Writing community</h3>
+                <p>Connect with creative locals</p>
+            </div>
+        </div>
+
+        <!--flex container for writing room background and purpose-->
+        <div class="flex-writingroom">
+            <div id="about-writingroom">
+                <p>
+                    As a procrastinating writer, an expat and a gay woman who's recently relocated from hectic East London to
+                    suburban Dublin on a quest for a slower, more mindful life,
+                    I know how important it is to find a welcoming and supportive community who share the same interests.
+                </p>
+                <br>
+                <p>
+                    That's how Writing Room came about. I wanted to create an inclusive, safe and meaningful space for writers to write, 
+                    develop and connect by sharing their stories. We are all about writing and
+                    slowing down, so we write longhand. We meet regularly for friendly writing sessions, critique workshops and 
+                    every couple of months we come together to chat about a book on writing or mindfulness as part of our Mindful Reader Bookclub.
+                    Daily Morning Pages sessions are there to encourage us to show up and write every day, reconnect with ourselves and boost our creativity.</p>
+                <br>
+                <p>
+                    All events are free and local, held online or in <strong>Malahide</strong>. 
+                </p>
+                <br>
+                <p>
+                    Come and join us for one of our popular events - all you need is a pen and a notebook, no
+                    writing or mindfulness experience is necessary!
+                </p>
+            </div>
+
+            <!--background image as decorative addition to the text block-->
+            <div id="mission-photo"></div>
+        </div>
+
+        <!--call to action button linked to the events section-->
+        <div class="page-button">
+            <a class="button" href="#events-schedule" aria-label="Go to the events schedule section">See our events!</a>
+        </div>
+    </section>
+
+    <!--MINDFUL WRITING SECTION-->
+
+    <section id="mindful-writing">
+
+        <!--section header-->
+        <h2 class="intro">Mindful writing</h2>
+
+        <!--flex container for mindfulness intro text and decorative background image accompanying the text block-->
+        <div class="flex-mindfulness">
+            <div id="mindful-photo">
+            </div>
+
+            <div id="mindful-text">
+                <p><q>Mindfulness is the basic human ability to be fully present, aware of where we are and what we’re
+                        doing, and not overly reactive or overwhelmed by what’s going on around us</q>, says Jon
+                    Kabat-Zinn, pioneer of mindfulness-based stress reduction.
+                </p>
+                <br>
+                <p>Research demonstrates that mindfulness improves a person’s ability to concentrate, decreases the fear
+                    of being judged and enhances open-minded thinking while reducing aversive self-conscious thinking.
+                    These points map directly onto key characteristics of creative habits of working, thinking, and
+                    being in the world.
+                </p>
+                <br>
+                <p>Mindful writing enables us to reconnect with the essence of the writing process, and both can be
+                    very therapeutic. Using simple meditation and writing exercises, you can learn how to find stillness
+                    in your mind, move through creative blocks caused by over-thinking or self-criticism. This involves
+                    stripping away the layers of “noise” that cloud your view of the world—things like
+                    fear, anxiety, and rambling thoughts. As you get rid of these obstructions, you will start to see
+                    the world more clearly, the goal of every writer.
+                </p>
+                <br>
+                <p>
+                    Our online <strong>Morning Pages sessions</strong> will get you started!
+                </p>
+
+                <!--link to second page with further reading on morning pages-->
+                <a href="morningpages.html" aria-label="Go to the second page with further reading on morning pages">Find out more...</a>
+            </div>
+        </div>
+    </section>
+
+    <!--SCHEDULE OF EVENTS SECTION-->
+
+    <section id="events-schedule">
+
+        <!--section header-->
+        <h2 class="intro">Mindful Writing Events</h2>
+
+        <!--intro text-->
+        <p>Join one of our free events!</p>
+        <br>
+        <p>Find time for yourself and your writing, get unblocked and connect with other writers.<br>
+            To sign up, fill out the <a href="#form-section" aria-label="Go to the contact form section">contact us form</a> and select the event you want to attend.<br>
+            Just bring a pen and notebook with you, we write offline!<br>
+            We hope to see you there!</p>
+
+        <!--flex container for 4 reposive blocks with event types-->
+        <div class="flex-events">
+            <div class="opal-events" id="morning-pages">
+                <h3 class="category">Morning Pages</h3>
+                <div class="paragraph-box">
+                    <p><em>Mon-Sat</em></p>
+                    <p>7.00am - 8.00am</p>
+                    <p><a href="morningpages.html" aria-label="Go to the second page with further reading on morning pages">About Morning Pages</a></p>
+                    <p>online (Zoom)</p>
+                </div>
+            </div>
+            <div class="lavender-events" id="writing-cafe">
+                <h3 class="category">Writing Cafe</h3>
+                <div class="paragraph-box">
+                    <p><em>Wed & Fri</em></p>
+                    <p>6.30pm - 8.00pm</p>
+                    <p>(dedicated to writing)</p>
+                    <p>The Garden House Cafe</p>
+                </div>
+            </div>
+            <div class="opal-events" id="critique-workshop">
+                <h3 class="category">Critique Workshop</h3>
+                <div class="paragraph-box">
+                    <p><em>Last Friday of the month</em></p>
+                    <p>6.30pm - varies</p>
+                    <p>(feedback workshop)</p>
+                    <p>The Garden House Cafe</p>
+                    <P>& social drinks afterwards</P>
+                </div>
+            </div>
+            <div class="lavender-events" id="mindful-reader">
+                <h3 class="category">Mindful Reader</h3>
+                <div class="paragraph-box">
+                    <p><em>Bimonthly bookclub</em></p>
+                    <p>next date: 3rd July, 4pm</p>
+                    <p><a href="docs/reading-list.pdf" target="_blank" rel="noopener"
+                            aria-label="Download reading list in pdf format for the bookclub (opens in a new window)">Download Reading List in PDF</a>
+                    </p>
+                    <p>The Garden House Cafe</p>
+                </div>
+            </div>
+        </div>
+
+        <!--call to action button linked to contact form-->
+        <div class="page-button">
+            <a class="button" href="#form-section" aria-label="Go to contact form section to sign up">Sign up!</a>
+        </div>
+    </section>
+
+    <!--GALLERY SECTION-->
+
+    <section id="past-events">
+
+        <!--section header and intro text-->
+        <h2 class="intro">Past Events</h2>
+        <p>We are a friendly bunch of writers!<br>
+            You don't need to be an experienced writer or know anything about mindfulness to join us. Everyone is
+            welcome.<br>
+            Here are some moments captured during our writing cafe events.</p>
+
+        <!--masonry style gallery of images-->    
+        <div class="gallery">
+            <img src="assets/images/writer-2.webp" alt="A girl writing in her notebook at a desk">
+            <img src="assets/images/coffee-with-writers.webp" alt="A close-up of three cups with hot and cold drinks">
+            <img src="assets/images/writer-1.webp" alt="A man with a grey beard writing in a notebook">
+            <img src="assets/images/notebook-and-tea.webp" alt="Pages of a notebook covered in handwritten text">
+            <img src="assets/images/writing-friends.webp" alt="Three girls laughing">
+            <img src="assets/images/writer-3.webp" alt="A woman sitting with her back against a tree and writing in her notebook">
+            <img src="assets/images/writing-hands-1.webp" alt="Hand holding a pen over an open notebook">
+            <img src="assets/images/writing-workshop.webp" alt="Two young people reading and writing together at a table">
+        </div>
+    </section>
+
+    <!--LOCATION SECTION-->
+    
+    <section id="location">
+
+        <!--section header and location text-->
+        <h2 class="intro">Where we write</h2>
+        <div class="flex-location">
+            <div id="address">
+                <p>We meet, write and chat in the lovely coffee shop in <a href="https://thegardenhouse.ie/pages/cafe"
+                        target="_blank" rel="noopener" aria-label="Go to homepage of the Garden House cafe {opens in a new window)">The
+                        Garden House Cafe, Malahide.</a></p>
+                <br>
+                <p><strong>Address:</strong></p>
+                <p>Backroad, Mabestown,<br>
+                    Malahide,<br>
+                    Co Dublin K36 PD77</p>
+                <br>
+                <p>After the critique workshops, we often head to the <a href="http://gibneys.com/" target="_blank" rel="noopener"
+                        aria-label="Go to homepage of Gibney's pub (opens in a new window)">Gibney's Of Malahide</a> pub<br>to
+                    chat and celebrate a job well done over a drink.</p>
+            </div>
+
+            <!--embedded google maps showing the location-->
+            <div id="map">
+                <iframe title="Embedded google maps"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9993.802077096936!2d-6.163521235800249!3d53.44552818382106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48671a84939189fd%3A0xb652de11ac2f212!2sThe%20Garden%20House!5e0!3m2!1sen!2suk!4v1623697335355!5m2!1sen!2suk"
+                    width="400" height="300" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!--CONTACT FORM SECTION-->
+
+    <section id="form-section">
+
+        <!--section header with a decorative font awesome icon-->
+        <h2 class="intro">Sign up and write <i class="fas fa-feather-alt"></i></h2>
+
+        <!--contact form-->
+
+        <form class="signup-form" action="https://formdump.codeinstitute.net" method="POST">
+            <label for="name-field"><strong>Name:</strong></label>
+            <input class="text-input" id="name-field" type="text" name="first_name" required>
+            <br>
+            <label for="email-field"><strong>Email:</strong></label>
+            <input class="text-input" id="email-field" type="email" name="email" required>
+            <br>
+            <input class="form-block" id="morning-session" type="radio" name="event" value="morning_pages" checked required>
+            <label for="morning-session">Morning Pages</label>
+            <br>
+            <input class="form-block" id="writing-session" type="radio" name="event" value="writing_cafe">
+            <label for="writing-session">Writing Cafe</label>
+            <br>
+            <input class="form-block" id="workshop" type="radio" name="event" value="critique_workshop">
+            <label for="workshop">Workshop</label>
+            <br>
+            <input class="form-block" id="bookclub" type="radio" name="event" value="windful_bookclub">
+            <label for="bookclub">Bookclub</label>
+            <br>
+            <input class="form-block" id="question" type="radio" name="event" value="question">
+            <label for="question">Other</label><br>
+            <br>
+
+            <label for="message-field"><strong>Your message:</strong></label><br>
+            <br>
+            <textarea id="message-field" name="message" cols="50" rows="5"
+                placeholder="Sign up by selecting one of the events above or send me a message if you have any questions"></textarea>
+
+            <input id="signup-button" class="button" type="submit" value="Send" aria-label="Submit your contact form message">
+        </form>
+    </section>
+
+    <!--FOOTER SECTION-->
+
+    <!--with flex container for social links, signup to newsletter form and back to top button-->
+
+    <footer>
+        <ul class="flex-social-links">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Visit our Facebook page (opens in a new window)"><i class="fab fa-facebook-square"></i></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Visit our Instagram page (opens in a new window)"><i class="fab fa-instagram-square"></i></a></li>
+            <li><a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Visit our Twitter page (opens in a new window)"><i class="fab fa-twitter-square"></i></a></li>
+        </ul>
+        <form class="flex-newsletter">
+            <input class="text-input" id="newsletter-email" type="email" placeholder="Sign up for a newsletter" required>
+            <input id="newsletter-button" class="button" type="submit" value="Sign me up!" aria-label="Sign up for a newsletter">
+        </form>
+        <a href="index.html" id="footer-button" class="button" aria-label="Jump back to the top of the home page"><p>Top <i class="fas fa-angle-double-up"></i></p></a>
+        </footer>
+
+    <!--font awesome script-->
+    <script src="https://kit.fontawesome.com/640b7c3c20.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
